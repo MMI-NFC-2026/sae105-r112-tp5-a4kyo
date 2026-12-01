@@ -19,3 +19,7 @@ img[data-full-img] {
   max-width: 80vw;
   max-height: 80vh;
 }
+
+dialog#lightbox::backdrop {
+  background-color: rgb(139 69 19 / 0.5);
+}
