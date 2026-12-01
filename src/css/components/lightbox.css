@@ -23,3 +23,22 @@ img[data-full-img] {
 dialog#lightbox::backdrop {
   background-color: rgb(139 69 19 / 0.5);
 }
+
+#lightbox[open] {
+  animation: zoom 600ms;
+}
+@keyframes zoom {
+  from {
+    transform: scale(0.1);
+  }
+}
+
+dialog#lightbox::backdrop {
+  background-color: rgb(139 69 19 / 0.5);
+  animation: fondu 3s;
+}
+@keyframes fondu {
+  from {
+    opacity: 0;
+  }
+}
